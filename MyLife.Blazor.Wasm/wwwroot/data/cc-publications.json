@@ -10,6 +10,18 @@
     },
     "publications": [
       {
+        "title": "Die Roboter Miezekatze braucht eine bessere Verkabelung! #3ddruck #3dprinting #3ddrucker",
+        "description": "Ich glaub, manche Umstände können auch echt nur andere 3D-Drucker Bastler und Maker verstehen. Euer Arduino Projekt verdrahten, wenn es in einer Katze steckt? \n#arduino #elektronik #bastler #maker",
+        "url": "https://www.youtube.com/shorts/01mxhy_6AXg",
+        "image_url": "https://i1.ytimg.com/vi/01mxhy_6AXg/hqdefault.jpg"
+      },
+      {
+        "title": "BambuLab A1 Mini ist nicht zerstörbar! #3ddruck #3dprinting #3ddrucker #bambulab",
+        "description": "Ein BambuLab A1 Mini ist echt sowas von nicht kaputthaut. Selbst wenn ich es nicht wirklich schaffe! Sind eure 3D-Drucker in guten Zustand?",
+        "url": "https://www.youtube.com/shorts/2OTc34fKUoA",
+        "image_url": "https://i3.ytimg.com/vi/2OTc34fKUoA/hqdefault.jpg"
+      },
+      {
         "title": "Was ist ein 3D-Drucker Benchy? #3ddruck #3dprinting #3ddrucker",
         "description": "Warum druckt eigentlich jeder dieses kleine Boot?\n\nDas 3DBenchy stammt vom Schweden Daniel Norée von Creative Tools und ist seit April 2015 online.\n\nEs ist ein Foltertest für deinen Drucker: Überhänge, Brücken, Löcher und feine Schrift in einem Teil. Fäden oder ein verzogener Rumpf fallen sofort auf.\n\nNur 6 cm lang, in rund einer Stunde gedruckt und für alle gleich. Deshalb gilt es als das meistgedruckte 3D-Modell der Welt, und seit 2025 ist es gemeinfrei (CC0).\n\nWie sah dein erstes Benchy aus? Zeig's in den Kommentaren!\n\nFotos: Creative Tools, CC BY 2.0, via Wikimedia Commons\n\n#thestutteringnerd #3dbenchy #benchy #3ddruck #3dprinting #3ddrucker #kalibrierung #makers #filament #3dprint",
         "url": "https://www.youtube.com/shorts/2ycKYw7lM6I",
@@ -86,18 +98,6 @@
         "description": "Da ist nun endlich der BambuLab P3C - von vielen 3D-Drucker erwartet. Ich muss sagen, dieser ist preiswerter als gedacht. Was meint ihr? Vor allem im Vergleich zum nbeuen H3C. Eine Konkurenz zum SnapMaker U1",
         "url": "https://www.youtube.com/shorts/5KtmnlI0OPo",
         "image_url": "https://i2.ytimg.com/vi/5KtmnlI0OPo/hqdefault.jpg"
-      },
-      {
-        "title": "3D-Drucker Filament lagern #3ddruck #3dprinting #3ddrucker",
-        "description": "3D-Drucker Filament lagern, ist entweder ganz leicht oder doch komplex. Was sind eure Tipps für Anfänger?",
-        "url": "https://www.youtube.com/shorts/UVLAClWscC8",
-        "image_url": "https://i2.ytimg.com/vi/UVLAClWscC8/hqdefault.jpg"
-      },
-      {
-        "title": "Ist der AnyCubic 3D Drucker, gut für Anfänger? #3ddruck #3dprinting #3ddrucker",
-        "description": "Ist der Anycubic Kobra X ein guter 3D-Drucker für Anfänger?\n\nKurz: ja. Für rund 270 € druckst du vier Farben ab Werk, auf 26 × 26 cm – und das Bett nivelliert sich selbst.\n\nDer Haken: Spulen einlegen ist fummelig, und die App wirkt noch unfertig.\n\nDie Alternative: Bambu Lab A1 mini. Rund 200 €, kleinerer Bauraum, eine Farbe (ohne AMS lite) – aber er kalibriert sich komplett selbst.\n\nWas würdest du nehmen: Kobra X oder A1 mini?\n(Preise: Stand November 2026)\n\n#3ddruck #3ddrucker #anycubic #kobrax #bambulab #a1mini #3dprinting #mehrfarbdruck #maker #thestutteringnerd",
-        "url": "https://www.youtube.com/shorts/JEUUIM7_EcM",
-        "image_url": "https://i3.ytimg.com/vi/JEUUIM7_EcM/hqdefault.jpg"
       }
     ]
   },
