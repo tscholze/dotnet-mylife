@@ -10,6 +10,12 @@
     },
     "publications": [
       {
+        "title": "Wie die 3D-Drucker Build Plate reinigen? #3ddruck #3dprinting #3dprinterupgrade #3ddrucker",
+        "description": "Eine Frage aus unserer 3D-Drucker Community: ￼Wie reinigt ihr euren 3D-Drucker bzw. dessen Build Plate?",
+        "url": "https://www.youtube.com/shorts/XYE73A5GXc0",
+        "image_url": "https://i1.ytimg.com/vi/XYE73A5GXc0/hqdefault.jpg"
+      },
+      {
         "title": "Die Roboter Miezekatze braucht eine bessere Verkabelung! #3ddruck #3dprinting #3ddrucker",
         "description": "Ich glaub, manche Umstände können auch echt nur andere 3D-Drucker Bastler und Maker verstehen. Euer Arduino Projekt verdrahten, wenn es in einer Katze steckt? \n#arduino #elektronik #bastler #maker",
         "url": "https://www.youtube.com/shorts/01mxhy_6AXg",
@@ -92,12 +98,6 @@
         "description": "Verschenkt ihr oder schenkt ihr euch selbst zum weihnachtlichen Fest einen 3D-Drucker?",
         "url": "https://www.youtube.com/shorts/N5Te9vcmrYA",
         "image_url": "https://i3.ytimg.com/vi/N5Te9vcmrYA/hqdefault.jpg"
-      },
-      {
-        "title": "Endlich ist der #bambulab P3C da!  #3ddruck #3dprinting #3ddrucker #3dprinterupgrade",
-        "description": "Da ist nun endlich der BambuLab P3C - von vielen 3D-Drucker erwartet. Ich muss sagen, dieser ist preiswerter als gedacht. Was meint ihr? Vor allem im Vergleich zum nbeuen H3C. Eine Konkurenz zum SnapMaker U1",
-        "url": "https://www.youtube.com/shorts/5KtmnlI0OPo",
-        "image_url": "https://i2.ytimg.com/vi/5KtmnlI0OPo/hqdefault.jpg"
       }
     ]
   },
