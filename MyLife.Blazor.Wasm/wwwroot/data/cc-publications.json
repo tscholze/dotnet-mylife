@@ -8,7 +8,98 @@
       "language": "de",
       "profile_url": "https://www.youtube.com/user/TobiasScholze"
     },
-    "publications": []
+    "publications": [
+      {
+        "title": "Eure 3D-Druck Größen sind echt krass! #3ddruck #3dprinting #diy #3ddrucker #3dprint",
+        "description": "Ihr habt echt schon sehr große Modelle auf euren 3D-Drucker! Allein wieviel Kilo Filament sind denn das?",
+        "url": "https://www.youtube.com/shorts/W59UQMRDyow",
+        "image_url": "https://i4.ytimg.com/vi/W59UQMRDyow/hqdefault.jpg"
+      },
+      {
+        "title": "Gab es einen 3-D Drucker zu Weihnachten? #3ddruck #3dprinting #3dprinterupgrade #3ddrucker #diy",
+        "description": "Hat euch der Weihnachtsmann etwas für einen 3D-Drucker gegeben oder vielleicht sogar einen ganz neuen 3D-Drucker? Falls ja, war es ein Geschenk an euch selbst? Frohe Weihnachten!",
+        "url": "https://www.youtube.com/shorts/KgAukBEfExw",
+        "image_url": "https://i4.ytimg.com/vi/KgAukBEfExw/hqdefault.jpg"
+      },
+      {
+        "title": "3D-Drucker ihr an Weihnachten? #3ddruck #3dprinting #diy #3ddrucker #weihnachten",
+        "description": "Nutzt ihr euren 3D-Drucker an Weihnachten? Zeigt ihr ihn anderen oder denkt ihr an alles nur nicht an das Hobby? So oder so, fröhliche Weihnachten euch!",
+        "url": "https://www.youtube.com/shorts/tz7z9OWNCro",
+        "image_url": "https://i1.ytimg.com/vi/tz7z9OWNCro/hqdefault.jpg"
+      },
+      {
+        "title": "Bin BambuLab zu Sovol 3D-Drucker #3ddruck #3dprinting #3dprinterupgrade #3ddrucker #3dprint #diy",
+        "description": "beim 3D-Drucker Hobby gibt es wohl echt kein hartes Raster. Ich dachte immer, dass es von einem einfachen Bambu 3D-Drucker dann eher zu einem selbst gebauten geht und nicht andersrum. Spannend, dass es auch anders geht. \n\n#bambulab #sovol #prusa",
+        "url": "https://www.youtube.com/shorts/sb-wQOFyAqI",
+        "image_url": "https://i4.ytimg.com/vi/sb-wQOFyAqI/hqdefault.jpg"
+      },
+      {
+        "title": "Aus Zufall zum erfolgreichsten Modell #3ddruck #3dprinting #diy #3ddrucker #3dprint",
+        "description": "Was damals als kleine Geste für einen Freund anfing, hat, sich zu meinen bescheidenen aber besten Modell auf Maker World entwickelt. Es sind also meistens die Zufälle, was auch anderen gefallen!\n\n#makerworld #eisenbahn #dampflok",
+        "url": "https://www.youtube.com/shorts/LIFrFdQE4yo",
+        "image_url": "https://i1.ytimg.com/vi/LIFrFdQE4yo/hqdefault.jpg"
+      },
+      {
+        "title": "Was ist eure Lieblingsdüse im 3D-Drucker? #3ddruck #3dprinting #diy #3ddrucker #3dprint",
+        "description": "Welche Düse verwendet ihr bei eurem 3D-Drucker? Ich bin ehrlich, ich bin langweilig, ich meistens immer die gleiche 0,4 Düse. Jetzt hab ich einfach mal für ein IKEA Skadis Teil ein 0,6 Düse verwendet. Ich muss sagen, für mich ist die Druckqualität vollkommen ausreichend. Mit dem Matten Filament ist es in 3D-Druck vielleicht auch mehr kaschiert. Welche Düse nutzt ihr am meisten?",
+        "url": "https://www.youtube.com/shorts/9NrL0CO7Qp0",
+        "image_url": "https://i2.ytimg.com/vi/9NrL0CO7Qp0/hqdefault.jpg"
+      },
+      {
+        "title": "Ist BambuLab nur ein Hypev #3ddruck #3dprinting #3ddrucker #bambulab",
+        "description": "Jetzt mal im Ernst und ohne Spaß gefragt. Ist für euch Bambulab nur ein Hype? Persönlich findet, dass sie wirklich mittlerweile super 3D-Drucker haben und ich allen dazu rate. Aber man darf natürlich auch nicht vergessen, dass es Kino stammt aber macht es das wirklich schlecht?\n\n#diy #3dprinterupgrade",
+        "url": "https://www.youtube.com/shorts/5UL5iYquuf4",
+        "image_url": "https://i2.ytimg.com/vi/5UL5iYquuf4/hqdefault.jpg"
+      },
+      {
+        "title": "Gibt nicht euer Hobby auf, nur weil es am Boden liegt! #3ddruck #3dprinting #diy #3ddrucker",
+        "description": "Egal was passiert, gebt euer Hobby nicht auf. Es gibt immer Rückschläge, aber im Rückblick kommt man immer weiter als was man denkt. Auch beim 3D-Drucker Hobby.",
+        "url": "https://www.youtube.com/shorts/uyv7ot5fxho",
+        "image_url": "https://i2.ytimg.com/vi/uyv7ot5fxho/hqdefault.jpg"
+      },
+      {
+        "title": "Welches Zubehör habt ihr für euren 3D-Drucker? #3ddruck #3dprinting #diy #3ddrucker",
+        "description": "Habt ihr euren 3D-Drucker irgendwie erweitert mit Zubehör? Gibt es eurer Meinung etwas, was man unbedingt machen sollte oder ist eigentlich alles nur wie man will?",
+        "url": "https://www.youtube.com/shorts/zp5-TGKiqag",
+        "image_url": "https://i3.ytimg.com/vi/zp5-TGKiqag/hqdefault.jpg"
+      },
+      {
+        "title": "Seid ihr oder wollt ihr Resin 3D-Drucker werden und mit Harz arbeiten? #3ddruck #3dprinting #diy",
+        "description": "Für mich sind Resin-Drucker immer noch etwas komplex. Es gibt einfach viele Schritte, die man beachten muss. Trotzdem sollte man sie nicht vergessen, denn sie können wirklich sehr detaillierte Modelle herstellen.\n\nAnders als bei Filament-Druckern ist das mit den Stützstrukturen auch wesentlich einfacher.\n\nHabt ihr oder wollt ihr einen Resin 3D-Drucker?\n\n#3dprinterupgrade #arduino #handwerk \n\n#resin #sla",
+        "url": "https://www.youtube.com/shorts/kHSMHJWwp-M",
+        "image_url": "https://i4.ytimg.com/vi/kHSMHJWwp-M/hqdefault.jpg"
+      },
+      {
+        "title": "Was macht ihr, wenn eure 3D-Drucker so aussieht? #3ddruck #3dprinting #diy #3ddrucker #3dprinter",
+        "description": "Was würdet ihr machen, wenn die Düse von einem 3D-Drucker so aussieht? Mit Hitze arbeiten? Da hatte ich aber schon krasse Fails.",
+        "url": "https://www.youtube.com/shorts/cwvnQWDbziU",
+        "image_url": "https://i4.ytimg.com/vi/cwvnQWDbziU/hqdefault.jpg"
+      },
+      {
+        "title": "Traut euch beim 3D-Drucker mehr zu! #3ddruck #3dprinting #diy #3ddrucker",
+        "description": "Wenn ich eines in der 3D-Drucker Hobby Zeit gelernt hab, dann ist es, dass man sich ruhig mehr trauen sollte! Handwerklich hatte ich immer große Sorgen und hab mich niemals getraut. Mittlerweile tue ich es! Natürlich ist es nicht immer erfolgreich. Danke immer wieder für die Motivation @3D_Onkel !",
+        "url": "https://www.youtube.com/shorts/3TfPGZC1Dro",
+        "image_url": "https://i4.ytimg.com/vi/3TfPGZC1Dro/hqdefault.jpg"
+      },
+      {
+        "title": "Build Plates für 3D-Drucker können echt verwirrend sein #3ddruck #3dprinting #3ddrucker #diy",
+        "description": "Mittlerweile ist es ja schon fast eine Wissenschaft, die richtige Build Plate für den 3D-Drucker zu finden. Bei dem modernen ist die Frage welche machen überhaupt noch Sinn? Beziehungsweise kann von euch einer noch aus den alten Zeiten sich ein Glas Druckplatten erinnern? \n\n#bambulab",
+        "url": "https://www.youtube.com/shorts/382UuOAbK9Q",
+        "image_url": "https://i4.ytimg.com/vi/382UuOAbK9Q/hqdefault.jpg"
+      },
+      {
+        "title": "Das geriffelte Wienerle ist da! #3ddruck #3dprinting #3ddrucker #diy #3dprint",
+        "description": "Es ist da! Mein neues 3D-Drucker geriffeltes Wienerle! Auch auf MakerWorld! Es muss nicht immer der Standard für die Vase sein oder so. Jetzt könnt ihr auch eure Wurst ausdrucken. Wer schafft denn die größte Wurst?",
+        "url": "https://www.youtube.com/shorts/ElXSj582YT8",
+        "image_url": "https://i2.ytimg.com/vi/ElXSj582YT8/hqdefault.jpg"
+      },
+      {
+        "title": "Auch mit einem kleinen 3D-Drucker kann man Freunden helfen! #3ddruck #3dprinting #3ddrucker #3dprint",
+        "description": "Mit einem 3D-Drucker kann man Freunden Familien Nummer helfen. Dafür muss dieser nicht groß oder besonders sein. Ein kleiner Bambulab A1 mini reicht oft schon aus, um Freunden helfen zu können.\n\n#bambulab #prusa",
+        "url": "https://www.youtube.com/shorts/CcP0I6MrXiM",
+        "image_url": "https://i4.ytimg.com/vi/CcP0I6MrXiM/hqdefault.jpg"
+      }
+    ]
   },
   {
     "account": {
